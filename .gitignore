@@ -1,0 +1,20 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Secrets & Environment Vars
+.env
+.env.local
+
+# Python Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs (Optional but recommended)
+.vscode/
+.idea/
+
+# OS Specific
+.DS_Store
